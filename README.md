@@ -2,6 +2,18 @@
 
 A responsive one-page website developed as part of the Digital Heroes Frontend Development Assessment. The project represents a fictional digital agency and focuses on clean design, responsive layouts, accessibility, and modern frontend development practices using HTML, CSS, and JavaScript.
 
+## Live Demo
+https://north-peak-digital-lime-chi.vercel.app/
+
+## GitHub Repository
+https://github.com/vidushisingh123/NorthPeak-Digital
+
+
+## Lighthouse Scores
+Performance - 92
+Accessibility - 97
+Best Practices - 100
+SEO - 100
 
 ## Features
 
@@ -28,15 +40,9 @@ NorthPeak-Digital/
 │
 ├── index.html
 ├── style.css
+├── style.min.css
 ├── script.js
-├── README.md
-
-
-## Running the Project
-
-Clone or download the repository and open `index.html` in your browser.
-
-For the best development experience, run the project using the **Live Server** extension in Visual Studio Code.
+├── script.min.js
 
 
 ## Accessibility
